@@ -342,7 +342,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  
 --- a/net/ipv4/fib_trie.c
 +++ b/net/ipv4/fib_trie.c
-@@ -3005,11 +3005,13 @@ static const struct seq_operations fib_r
+@@ -3017,11 +3017,13 @@ static const struct seq_operations fib_r
  
  int __net_init fib_proc_init(struct net *net)
  {
@@ -358,7 +358,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  			fib_triestat_seq_show, NULL))
  		goto out2;
  
-@@ -3020,17 +3022,21 @@ int __net_init fib_proc_init(struct net
+@@ -3032,17 +3034,21 @@ int __net_init fib_proc_init(struct net
  	return 0;
  
  out3:
@@ -409,7 +409,7 @@ Signed-off-by: Felix Fietkau <nbd@nbd.name>
  
 --- a/net/ipv4/inet_timewait_sock.c
 +++ b/net/ipv4/inet_timewait_sock.c
-@@ -290,7 +290,7 @@ void __inet_twsk_schedule(struct inet_ti
+@@ -292,7 +292,7 @@ void __inet_twsk_schedule(struct inet_ti
  	 */
  
  	if (!rearm) {
